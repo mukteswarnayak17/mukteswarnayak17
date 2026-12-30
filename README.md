@@ -1,10 +1,8 @@
+<p align="center">
+  <img src="./assets/banner-with-photo.png" alt="Mukteswar Nayak — Data Analyst" width="100%" />
+</p>
+
 <div align="center">
-
-# Hi, I'm Mukteswar Nayak
-
-### Data Analyst turning raw data into clear, decision-ready insights
-
-**Python · SQL · Power BI · Excel**
 
 📍 Chennai, India
 
