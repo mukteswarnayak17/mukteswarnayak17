@@ -1,103 +1,82 @@
-<p align="center">
-  <img src="./assets/banner-with-photo.png" alt="Mukteswar Nayak — Data Analyst" width="100%" />
-</p>
-
 <div align="center">
 
-📍 Chennai, India
+<!-- Replace the src below with your current banner image URL -->
+<img src="YOUR_BANNER_IMAGE_URL_HERE" alt="Mukteswar Nayak — Data Analyst" width="100%" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mukteswarnayak17.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mukteswar-nayak)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mukteswarnayak17@gmail.com)
+<br />
+
+<p>📍 Chennai, India &nbsp;·&nbsp; Final-Year B.Tech in AI & Data Science</p>
+
+<p>
+  <a href="https://mukteswarnayak17.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mukteswar-nayak/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mukteswarnayak17@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
 ---
 
-I build practical analytics projects end to end — cleaning messy data, modelling it properly, and presenting the story in dashboards and analysis that support real business decisions.
+I build end-to-end analytics projects — cleaning raw data, modelling it properly, and turning findings into dashboards that support real business decisions.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>🔍 Analyse</strong><br/>
-      <sub>Exploratory analysis, SQL querying, and pattern-finding in Python</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>📊 Visualise</strong><br/>
-      <sub>Interactive Power BI and Excel dashboards built for decision-makers</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>💡 Recommend</strong><br/>
-      <sub>Findings translated into clear, actionable business recommendations</sub>
-    </td>
-  </tr>
-</table>
+| 🔍 **Analyse** | 📊 **Visualise** | 💡 **Recommend** |
+| :--- | :--- | :--- |
+| Exploratory analysis, SQL querying, and pattern-finding in Python | Interactive Power BI and Excel dashboards built for decision-makers | Insights translated into clear, actionable business recommendations |
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | What it explores | Tools |
-| --- | --- | --- |
-| **[B2B SaaS Customer Retention Analytics](https://github.com/mukteswarnayak17/B2B-SaaS-Customer-Retention-Analytics)** | Revenue churn and retention across 1,200 accounts — where MRR is lost, which segments are exposed, and what signals sit alongside churn risk | Power BI · DAX · MySQL · Excel Power Query |
-| **[Walmart Data Analysis](https://github.com/mukteswarnayak17/walmart-data-analysis-python-sql)** | End-to-end sales analysis covering cleaning, database loading, and business problems on sales, customer behaviour, and profitability | Python · SQL |
-| **[Customer Shopping Behaviour Analysis](https://github.com/mukteswarnayak17/customer-shopping-behavior-analysis-python-sql-powerbi)** | Customer patterns, top products, and revenue insights from shopping data, presented in an interactive dashboard | Python · MySQL · Power BI |
-| **[Employee Attrition Analysis](https://github.com/mukteswarnayak17/employee-attrition-analysis-powerbi)** | How salary, age, and job role relate to turnover in IBM HR data, with insights for improving retention | Power BI |
-| **[Zepto Inventory BI Analysis](https://github.com/mukteswarnayak17/zepto-inventory-bi-analysis)** | SQL-based inventory analysis with insights presented in a Power BI report | SQL · Power BI |
+| Project | Highlights & Impact | Stack |
+| :--- | :--- | :--- |
+| **[B2B SaaS Customer Retention Analytics](https://github.com/mukteswarnayak17/YOUR_SAAS_REPO_NAME)** | Analyzed revenue churn across **1,200 accounts** to pinpoint MRR loss, high-risk segments, and early churn signals | Power BI · DAX · MySQL · Power Query |
+| **[Zepto Inventory BI Analysis](https://github.com/mukteswarnayak17/zepto-inventory-bi-analysis)** | Cleaned **3,732 inventory records** in SQL and built a 2-page Power BI report uncovering **28.57%** (Biscuits) and **21.71%** (Beverages/Dairy) stockout rates | SQL · Power BI |
+| **[Customer Shopping Behaviour Analysis](https://github.com/mukteswarnayak17/customer-shopping-behavior-analysis-python-sql-powerbi)** | End-to-end pipeline across **3,900 transactions** totaling **$233K in revenue**, **$59.76 AOV**, and a **27% subscription rate** | Python · MySQL · Power BI |
+| **[Walmart Data Analysis](https://github.com/mukteswarnayak17/walmart-data-analysis-python-sql)** | Automated ETL and SQL analysis across **10,000+ retail transactions** evaluating branch profitability and shift-level sales patterns | Python · MySQL · SQLAlchemy |
+| **[Employee Attrition Analysis](https://github.com/mukteswarnayak17/employee-attrition-analysis-powerbi)** | Interactive HR dashboard analyzing how salary, age, and job role drive turnover in IBM HR data | Power BI · DAX |
+
+---
 
 ## 🛠️ Tech Stack
 
 **Programming & Analysis**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+</p>
 
 **Databases & BI**
-
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/skills-dark.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile/skills-light.gif" />
-    <img src="./profile/skills-dark.gif" alt="Data Analytics skills: SQL, Python, Power BI, Excel, Statistics and Business Analytics" width="100%" />
-  </picture>
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
 </p>
+
+**Tools & Workflow**
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+---
 
 ## 📚 Currently Learning
 
-Advanced SQL & Window Functions · Power BI & DAX · Data Modelling · Business Statistics · Data Storytelling · PL-300 Certification Preparation
-
-## 🕹️ Contribution Arcade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mukteswarnayak17/Mukteswarnayak17/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mukteswarnayak17/Mukteswarnayak17/output/pacman-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/Mukteswarnayak17/Mukteswarnayak17/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" width="100%" />
-  </picture>
-</p>
+`Advanced SQL & Window Functions` · `Power BI & DAX` · `dbt` · `Data Modelling` · `Business Statistics` · `PL-300 Prep`
 
 ---
 
 <div align="center">
 
-> *"Data is just noise until you tell its story."*
+*"Data is just noise until you tell its story."*
 
-Open to connecting with fellow data enthusiasts, analysts, and engineers — whether it's dashboard design, SQL optimisation, or a collaboration.
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mukteswar-nayak)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mukteswarnayak17.github.io/portfolio/)
-
-<img src="./assets/footer-waves.svg" alt="Animated Data Waves" width="100%" height="160" />
+Open to connecting for **Data Analyst**, **Business Analyst**, and **Product Analytics** roles and collaborations.
 
 </div>
